@@ -1,0 +1,108 @@
+:root {
+--bg: #28227b;
+--card: #212a6e;
+--primary: #ffffff;
+--text: #0d0e11;
+--muted: #000000;
+}
+
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: var(--bg);
+}
+
+.container {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.card {
+background-color: var(--card);
+width: 340px;
+padding: 30px;
+border-radius: 12px;
+text-align: center;
+color: var(--text);
+box-shadow: 0 10px 30px rgba(0,0,0,.4);
+transition: transform .3s;
+}
+
+.card:hover {
+transform: translateY(-8px);
+}
+
+/* Avatar */
+.avatar {
+width: 80px;
+height: 80px;
+background-color: var(--primary);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto 15px;
+font-size: 32px;
+font-weight: bold;
+}
+
+/* Textos */
+.role {
+color: var(--muted);
+font-size: 14px;
+margin-top: -5px;
+}
+
+.desc {
+font-size: 14px;
+line-height: 1.5;
+margin: 15px 0 25px;
+}
+
+/* Botões */
+.actions {
+display: flex;
+gap: 10px;
+}
+
+.btn {
+flex: 1;
+padding: 10px;
+border-radius: 6px;
+text-decoration: none;
+font-size: 14px;
+text-align: center;
+transition: background 0ms, color 0.3s;
+}
+
+.primary {
+background-color: var(--primary);
+olor: white;
+}
+
+.primary:hover {
+background-color: #3730a3;
+}
+
+.outline {
+border: 1px solid var(--primary);
+color: var(--primary);
+}
+
+.outline:hover {
+background-color: var(--primary);
+color: white;
+}
+
+/* Responsivo */
+@media (max-width: 400px) {
+.card {
+width: 90%;
+}
+}
